@@ -1,0 +1,161 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.search-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 15%;
+    width: 100%;
+}
+
+.logo {
+    font-size: 4rem;
+    font-weight: bold;
+    color: #4285f4;
+    margin-bottom: 2rem;
+}
+
+.search-form {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+    max-width: 600px;
+}
+
+.search-form input[type="text"] {
+    width: 100%;
+    padding: 1rem 1.5rem;
+    font-size: 1rem;
+    border: 1px solid #dfe1e5;
+    border-radius: 24px;
+    box-shadow: none;
+    outline: none;
+    margin-bottom: 2rem;
+}
+
+.search-form input[type="text"]:focus {
+    box-shadow: 0 1px 6px rgba(32, 33, 36, 0.28);
+    border-color: rgba(223, 225, 229, 0);
+}
+
+.button-container {
+    display: flex;
+    gap: 1rem;
+}
+
+.button-container button {
+    padding: 0.5rem 1rem;
+    font-size: 0.9rem;
+    background-color: #f8f9fa;
+    border: 1px solid #f8f9fa;
+    border-radius: 4px;
+    cursor: pointer;
+    color: #3c4043;
+}
+
+.button-container button:hover {
+    border: 1px solid #dadce0;
+    box-shadow: 0 1px 1px rgba(0, 0, 0, 0.1);
+}
+
+/* Results Page Styling */
+.results-page {
+    display: block;
+    align-items: initial;
+}
+
+.results-page header {
+    padding: 1.5rem 2rem;
+    border-bottom: 1px solid #ebebeb;
+    display: flex;
+    align-items: center;
+}
+
+.header-content {
+    display: flex;
+    align-items: center;
+    gap: 2rem;
+    width: 100%;
+}
+
+.logo.small {
+    font-size: 1.5rem;
+    margin-bottom: 0;
+}
+
+.logo.small a {
+    text-decoration: none;
+    color: #4285f4;
+}
+
+.search-form.small {
+    flex-direction: row;
+    max-width: 600px;
+}
+
+.search-form.small input[type="text"] {
+    margin-bottom: 0;
+    padding: 0.6rem 1.2rem;
+}
+
+.search-form.small button {
+    display: none; /* In Google, it's usually inside or triggered by Enter */
+}
+
+.results-container {
+    padding: 1rem 2rem 2rem 10rem;
+    max-width: 800px;
+}
+
+.stats {
+    font-size: 0.9rem;
+    color: #70757a;
+    margin-bottom: 1.5rem;
+}
+
+.results-list {
+    list-style: none;
+    padding: 0;
+}
+
+.result-item {
+    margin-bottom: 2rem;
+}
+
+.result-link {
+    font-size: 0.9rem;
+    color: #202124;
+    text-decoration: none;
+    display: block;
+    margin-bottom: 0.3rem;
+}
+
+.result-title {
+    font-size: 1.2rem;
+    margin: 0;
+    font-weight: normal;
+}
+
+.result-title a {
+    color: #1a0dab;
+    text-decoration: none;
+}
+
+.result-title a:hover {
+    text-decoration: underline;
+}
+
+.result-description {
+    font-size: 0.9rem;
+    color: #4d5156;
+    margin-top: 0.2rem;
+    line-height: 1.5;
+}
